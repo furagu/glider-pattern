@@ -1,0 +1,9 @@
+[project]
+name = "glider-pattern"
+version = "0.1.0"
+description = "Game of life glider pattern generator"
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = [
+    "svg-py>=1.10.0",
+]
